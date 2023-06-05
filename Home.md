@@ -1,4 +1,4 @@
-## Agro Kultūras Lapas Izstrādes Wiki
+## Agro Kultūras Lapas Izstrādes Wiki TEST
 
 Sveicināti Agro Kultūras Lapu Izstrādes Wiki! Šeit atrodas nepieciešamā informācija, norādes un saites, kas jums palīdzēs iepazīties ar šī projekta izstrādes procesu.
 
