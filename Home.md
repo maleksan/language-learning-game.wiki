@@ -11,7 +11,7 @@ Sveicināti Agro Kultūras Lapu Izstrādes Wiki! Šeit atrodas nepieciešamā in
 
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
 
-- [README](../README.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.
+- [README](../blob/main/README.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.
 - [Dizaina vadlīnijas](design-guidelines.md): Šī lapa ietver norādes par projekta dizainu, tostarp krāsu paleti, tipogrāfiju un vizuālo identitāti.
 
 ## Ieguldījums un palīdzība
