@@ -4,7 +4,7 @@ AC izmanto, lai novērtētu, vai uzdevums [precīzāk - user story] ir izpildīt
 
 Piemēri:
 
-1. Katram produktam tiek attēlota bilde, nosaukums, cena.
-2. Produkti ar akcijas cenu ir vizuāli izcelti.
-3. Noklikšķinot uz bildes vai nosaukuma, tiek atvērta lapa ar plašāku aprakstu.
-4. Produktu var pievienot preču grozam.
+1. Ir iespējams izvēlēties vismaz divas valodas ko apgūt
+2. Ir iespējams izvēlēties divus grūtības līmeņus
+3. Tiek attēlotas mācīšanās progress
+4. Var redzēt citu lietotāju mācīšanās progresu
