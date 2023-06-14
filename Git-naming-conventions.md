@@ -9,16 +9,16 @@ Example: `feature/user-authentication` or `bugfix/issue-123`
 
 ### Commit Messages:
 
-Write in the imperative mood (e.g., `"Fix bug"` instead of `"Fixed bug"`).
+Write in the imperative mood (e.g., `Fix bug` instead of `Fixed bug`).
 Keep the first letter capitalized.
 Keep the message concise and descriptive.
 Use present tense.
-Example: "Add login form validation" or "Refactor database queries"
+Example: `Add login form validation` or `Refactor database queries`
 
 ### Tags:
 
 Use lowercase letters.
 Separate words with hyphens (-).
 Choose a versioning scheme that suits your project (e.g., semantic versioning).
-Consider using a prefix for version tags (e.g., v1.0.0).
-Example: v2.1.3 or release-1.2.0
+Consider using a prefix for version tags (e.g., `v1.0.0`).
+Example: `v2.1.3`
