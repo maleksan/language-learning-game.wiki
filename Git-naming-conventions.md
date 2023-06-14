@@ -1,7 +1,7 @@
 ### Branch Names:
 
 Use lowercase letters.
-Separate words with hyphens (-) or underscores (_).
+Separate words with hyphens (-).
 Use descriptive names that indicate the purpose or feature of the branch.
 Avoid using spaces or special characters.
 Use prefixes to categorize branches (e.g., feature/, bugfix/, hotfix/, etc.).
