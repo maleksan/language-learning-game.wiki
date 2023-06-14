@@ -4,7 +4,7 @@ AC izmanto, lai novērtētu, vai uzdevums [precīzāk - user story] ir izpildīt
 
 Piemēri:
 
-1. Ir iespējams izvēlēties vismaz divas valodas ko apgūt
-2. Ir iespējams izvēlēties divus grūtības līmeņus
+1. Var apgūt ķīniešu skaitļus vismaz no 0-100
+2. Spēle palaižas bez kļūdām
 3. Tiek attēlotas mācīšanās progress
 4. Var redzēt citu lietotāju mācīšanās progresu
