@@ -1,11 +1,3 @@
-### Repository Names:
-
-Use lowercase letters.
-Separate words with hyphens (-) or underscores (_).
-Avoid using spaces or special characters.
-Keep the name concise and descriptive.
-Example: my-project or openai-gpt
-
 ### Branch Names:
 
 Use lowercase letters.
