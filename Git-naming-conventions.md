@@ -18,7 +18,7 @@ Example: "Add login form validation" or "Refactor database queries"
 ### Tags:
 
 Use lowercase letters.
-Separate words with hyphens (-) or underscores (_).
+Separate words with hyphens (-).
 Choose a versioning scheme that suits your project (e.g., semantic versioning).
 Consider using a prefix for version tags (e.g., v1.0.0).
 Example: v2.1.3 or release-1.2.0
